@@ -267,3 +267,62 @@ form button {
     }
 
 }
+
+
+
+/* MENU MOBILE */
+
+.menu-checkbox,
+.menu-ouverture,
+.menu-fermer {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    .entete {
+        flex-direction: row;
+        justify-content: space-between;
+        position: relative;
+        padding: 10px 20px;
+    }
+
+    .menu-checkbox {
+        display: none;
+    }
+
+    .menu-ouverture {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color: #2D6A4F;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #FFF8E9;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        z-index: 10;
+    }
+
+    .menu-checkbox:checked ~ .menu {
+        display: flex;
+    }
+
+    .menu-fermer {
+        display: block;
+        cursor: pointer;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .entete > .bouton-snacks {
+        display: none;
+    }
+}

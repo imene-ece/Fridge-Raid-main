@@ -9,87 +9,188 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="page-accueil">
+
+    <!-- EN-TÊTE -->
     <div class="entete">
 
-    <div class="logo">
-    <img src="images/logo.jpeg" alt="Logo FRIDGE RAID" width="200">
-    <p>FRIDGE RAID</p>
-</div>
-<input type="checkbox" id="menu-mobile" class="menu-checkbox">
-
-<label for="menu-mobile" class="menu-ouverture">
-    ☰
-</label>
-<div class="menu">
-    <label for="menu-mobile" class="menu-fermer">
-    Fermer ×
-</label>
-    <a href="index.html">ACCUEIL</a>
-    <a href="snacks.html">NOS SNACKS</a>
-    <a href="histoire.html">NOTRE HISTOIRE</a>
-    <a href="mission.html">NOTRE MISSION</a>
-    <a href="contact.html">CONTACT</a>
-</div>
-<a class="bouton-snacks" href="snacks.html">DÉCOUVRIR NOS SNACKS</a>
-</div>
-
-<div class="hero">
-<div class="hero-texte">
-
-
-    <p>ON JETTE PAS, ON CROQUE !</p>
-
-    <h2 class="titre-accueil">LES MOCHES ONT LA CLASSE.</h2>
-    
-
-    <p class="texte-accueil">
-        Bienvenue chez FRIDGE RAID !
-        La marque de snacks qui donne une seconde chance
-        aux fruits et légumes imparfaits.
-    </p>
-
-    <p>
-        Parce que les aliments moches ont aussi du goût,
-        nous les transformons en snacks gourmands.
-    </p>
-
-    <p>
-    <a class="bouton-snacks" href="snacks.html">DÉCOUVRIR NOS SNACKS</a>
-    </p>
+        <div class="logo">
+            <img src="images/logo.jpeg" alt="Logo FRIDGE RAID" width="200">
         </div>
-</div>
+        <input type="checkbox" id="menu-mobile" class="menu-checkbox">
 
-    <h2 class="titre-section">À DÉCOUVRIR</h2>
+        <label for="menu-mobile" class="menu-ouverture">
+        ☰
+        </label>
+        <div class="menu">
+            <label for="menu-mobile" class="menu-fermer">
+            Fermer ×
+            </label>
+            <a class="actif" href="index.html">ACCUEIL</a>
 
-    <p>Découvre nos deux catégories de snacks et trouve ton prochain coup de cœur !</p>
+            <a href="snacks.html">NOS SNACKS</a>
+            <a href="histoire.html">NOTRE HISTOIRE</a>
+            <a href="mission.html">NOTRE MISSION</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
 
-<p>
-    <a class="bouton-snacks" href="snacks.html">VOIR NOS SNACKS</a>
-</p>
+        <a class="bouton-snacks" href="snacks.html">
+            DÉCOUVRIR NOS SNACKS
+        </a>
 
-    <h2 class="titre-section">NOTRE MISSION</h2>
+    </div>
 
-<p>
-    Chez FRIDGE RAID, nous pensons que les fruits et légumes
-    imparfaits méritent eux aussi leur place.
-    Notre objectif : lutter contre le gaspillage alimentaire
-    en leur donnant une seconde vie.
-</p>
+    <!-- HERO PRINCIPAL -->
+    <section class="accueil-hero">
 
-<p>
-    <a class="bouton-snacks" href="mission.html">DÉCOUVRIR NOTRE MISSION</a>
-</p>
+        <div class="accueil-texte">
 
-    <h2 class="titre-section">ENVIE DE NOUS ÉCRIRE ?</h2>
+            <p class="etiquette">SNACKS • ANTI-GASPILLAGE</p>
 
-<p>
-    Une question sur FRIDGE RAID ou nos snacks ?
-    Nous serions ravis d'échanger avec toi !
-</p>
+            <h1>LES MOCHES<br>ONT LA CLASSE.</h1>
 
-<p>
-    <a class="bouton-snacks" href="contact.html">NOUS CONTACTER</a>
-</p>
+            <p class="accueil-sous-titre">
+                Des fruits et légumes imparfaits.<br>
+                Des snacks vraiment gourmands.
+            </p>
+
+            <p class="accueil-description">
+                On récupère les bons produits qui n'ont pas eu
+                la chance d'être parfaits, et on les transforme
+                en snacks à croquer.
+            </p>
+
+            <a class="accueil-bouton" href="snacks.html">
+                DÉCOUVRIR NOS SNACKS ↗
+            </a>
+
+        </div>
+
+        <div class="accueil-produits">
+
+            <p class="produits-etiquette">GOOD TASTE. ZERO WASTE.</p>
+
+            <div class="produits-images">
+
+                <div class="produit-chips">
+                    <img src="images/image.png" alt="Chips FRIDGE RAID">
+                </div>
+
+                <div class="produit-barre">
+                    <img src="images/pomme poire.png"
+                         alt="Barre de fruits pomme et poire">
+                </div>
+
+            </div>
+
+            <div class="produits-legumes">
+                <span>CONCOMBRE</span>
+                <span>BETTERAVE</span>
+                <span>CAROTTE</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BANDE VERTE -->
+    <section class="accueil-bande-verte">
+
+        <p>ON NE JUGE PAS UN FRUIT À SA TÊTE.</p>
+
+        <h2>
+            IMPARFAIT DEHORS.<br>
+            PARFAIT À CROQUER.
+        </h2>
+
+        <p>
+            Le gaspillage alimentaire n'a pas sa place dans nos placards.
+        </p>
+
+    </section>
+
+    <!-- LES DEUX FAMILLES DE SNACKS -->
+    <section class="accueil-categories">
+
+        <h2>À CHACUN SON CRUNCH.</h2>
+
+        <p class="categories-intro">
+            Deux familles de snacks. Une seule mission :
+            se régaler sans gaspiller.
+        </p>
+
+        <div class="categories-cartes">
+
+            <div class="categorie categorie-chips">
+
+                <img src="images/image.png" alt="Chips de légumes FRIDGE RAID">
+
+                <h3>LES CHIPS</h3>
+
+                <p>
+                    Des légumes sauvés, tranchés finement et
+                    transformés en chips ultra croustillantes.
+                </p>
+
+                <a href="snacks.html#chips">VOIR LES CHIPS</a>
+
+            </div>
+
+            <div class="categorie categorie-barres">
+
+                <img src="images/pomme poire.png"
+                     alt="Barre de fruits FRIDGE RAID">
+
+                <h3>LES BARRES DE FRUITS</h3>
+
+                <p>
+                    Trois recettes de fruits imparfaits,
+                    assemblés en barres tendres et naturellement gourmandes.
+                </p>
+
+                <a href="snacks.html#barres">VOIR LES BARRES</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HISTOIRE ET MISSION -->
+    <section class="accueil-engagement">
+
+        <div class="engagement-titre">
+            <h2>
+                SAUVÉS DU FRIGO.<br>
+                PAS DU GOÛT.
+            </h2>
+        </div>
+
+        <div class="engagement-texte">
+
+            <p>
+                Derrière chaque snack, des fruits et légumes écartés
+                pour leur apparence ou invendus, mais toujours bons à savourer.
+            </p>
+
+            <div class="engagement-liens">
+
+                <a href="histoire.html">NOTRE HISTOIRE ↗</a>
+
+                <a href="mission.html">NOTRE MISSION ↗</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PIED DE PAGE -->
+        <footer>
+        <div class="footer-logo">FRIDGE<br>RAID</div>
+        <p>LE GOÛT AVANT L’APPARENCE.</p>
+        <a href="contact.html">Contact</a>
+    </footer>
+
 </body>
 </html>

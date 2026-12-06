@@ -10,73 +10,63 @@
 
 <body>
 
-    <!-- EN-TÊTE -->
     <div class="entete">
-
         <div class="logo">
             <img src="images/logo.jpeg" alt="Logo FRIDGE RAID" width="200">
-            <p>FRIDGE RAID</p>
         </div>
-<input type="checkbox" id="menu-mobile" class="menu-checkbox">
-
-<label for="menu-mobile" class="menu-ouverture">
-    ☰
-</label>
+        <input type="checkbox" id="menu-mobile" class="menu-checkbox">
+        <label for="menu-mobile" class="menu-ouverture">☰</label>
         <div class="menu">
-            <label for="menu-mobile" class="menu-fermer">
-    Fermer ×
-</label>
+            <label for="menu-mobile" class="menu-fermer">Fermer ×</label>
             <a href="index.html">ACCUEIL</a>
             <a href="snacks.html">NOS SNACKS</a>
             <a href="histoire.html">NOTRE HISTOIRE</a>
             <a href="mission.html">NOTRE MISSION</a>
-            <a href="contact.html">CONTACT</a>
+            <a class="actif" href="contact.html">CONTACT</a>
         </div>
-
-        <a class="bouton-snacks" href="snacks.html">
-            DÉCOUVRIR NOS SNACKS
-        </a>
-
+        <a class="bouton-snacks" href="snacks.html">DÉCOUVRIR NOS SNACKS</a>
     </div>
 
-    <!-- CONTENU -->
-    <h1>CONTACT</h1>
+        <section class="contact-intro">
+        <p class="etiquette">ON GARDE LE CONTACT</p>
+        <h1>UNE QUESTION<br>À CROQUER ?</h1>
+        <p>Une idée de recette, une question sur nos produits ou une envie de collaborer ? Écris-nous.</p>
+    </section>
 
-    <h2>ENVIE DE NOUS ÉCRIRE ?</h2>
+    <section class="contact-blocs">
 
-    <p>
-        Une question sur FRIDGE RAID ?
-        Envie d'en savoir plus sur notre démarche ?
-        Écris-nous !
-    </p>
+        <div class="contact-infos">
+            <h2>FRIDGE RAID</h2>
+            <p>Le goût avant l’apparence.<br>Parlons snacks, anti-gaspi et bonnes idées.</p>
+            <p>
+                Email • <a href="mailto:hello@fridgeraid.fr">hello@fridgeraid.fr</a><br>
+            </p>
+        </div>
 
-    <h2>RESTONS EN CONTACT</h2>
+        <form id="formulaire-contact">
+            <h2>ENVOIE-NOUS UN MESSAGE</h2>
+            <p>
+                <label for="nom">Nom</label><br>
+                <input type="text" id="nom" name="nom" required>
+            </p>
+            <p>
+                <label for="email">Adresse e-mail</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="message">Ton message</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </p>
+            <button type="submit">ENVOYER LE MESSAGE ↗</button>
+        </form>
 
-    <!-- FORMULAIRE -->
-    <form id="formulaire-contact">
+    </section>
 
-        <p>
-            <label for="nom">Ton nom :</label><br>
-            <input type="text" id="nom" name="nom" required>
-        </p>
+    <footer>
+        <div class="footer-logo">FRIDGE<br>RAID</div>
+        <p>LE GOÛT AVANT L’APPARENCE.</p>
+    </footer>
 
-        <p>
-            <label for="email">Ton adresse e-mail :</label><br>
-            <input type="email" id="email" name="email" required>
-        </p>
-
-        <p>
-            <label for="message">Ton message :</label><br>
-            <textarea id="message" name="message" rows="5" required></textarea>
-        </p>
-
-        <button type="submit">ENVOYER</button>
-
-    </form>
-
-    <p>
-        <a href="index.html">RETOUR À L'ACCUEIL</a>
-    </p>
-   <script src="Javascript.js"></script>
+    <script src="Javascript.js"></script>
 </body>
 </html>

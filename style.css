@@ -822,3 +822,47 @@ form button {
     font-size: 14px;
     margin: 8px 0;
 }
+
+/* =================================
+   CORRECTIONS MOBILE (accueil + mission)
+================================= */
+@media screen and (max-width: 768px) {
+
+    /* Accueil et mission : tout en colonne */
+    .accueil-hero,
+    .mission-hero {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .accueil-texte,
+    .accueil-produits,
+    .mission-texte,
+    .mission-visuel {
+        width: 100%;
+        max-width: none;
+    }
+
+    /* Les 2 images du cadre jaune : plus grandes */
+    .produit-chips img,
+    .produit-barre img {
+        height: 260px;
+    }
+
+    /* Pastilles légumes (accueil) et ronds (mission) : retour à la ligne */
+    .produits-legumes,
+    .mission-aliments {
+        flex-wrap: wrap;
+    }
+
+    .produits-legumes span {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .aliment {
+        width: 70px;
+        height: 70px;
+    }
+}

@@ -7,5 +7,4 @@ if (formulaire) {
         alert("Merci pour ton message ! L'équipe FRIDGE RAID te remercie.");
 
     });
-
 }

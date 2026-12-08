@@ -7,7 +7,7 @@ FRIDGE RAID est une marque fictive de snacks anti-gaspillage qui transforme les 
 ## Membres du projet
 - Imene Aitzouaoui
 - Rooney Plazas Betancourt
-- maurine
+- Maurine Ducroux
 
 ## Objectif
 Créer un site vitrine pour présenter la marque, ses produits et son engagement contre le gaspillage alimentaire.
@@ -20,6 +20,7 @@ Créer un site vitrine pour présenter la marque, ses produits et son engagement
 ## Pages du site
 - Accueil
 - Nos produits
+- Notre histoire
 - Notre mission
 - Contact
 
